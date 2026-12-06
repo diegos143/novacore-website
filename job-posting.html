@@ -8,6 +8,8 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,500;0,600;0,700;0,800;1,500&family=Nunito:wght@400;500;600;700;800&family=Fredoka:wght@500;600;700&display=swap" rel="stylesheet">
+  
+  <!-- FIXED PATH: Single file directory -->
   <link rel="stylesheet" href="styles.css">
 </head>
 <body>
@@ -20,10 +22,10 @@
       </a>
       <nav aria-label="Section navigation">
         <a href="#about">About</a>
+        <a href="#gallery">Life Here</a>
         <a href="#role">Role</a>
         <a href="#requirements">Requirements</a>
         <a href="#details">Details</a>
-        <a href="#culture">Culture</a>
         <a href="#apply">Apply</a>
       </nav>
       <div class="topbar-actions">
@@ -37,10 +39,11 @@
   <div class="job-page">
 
     <header class="job-hero">
-      <div class="stamp-badge" aria-hidden="true">15<br>SLOTS<br>OPEN!</div>
       <span class="blob blob-teal blob-1"></span>
       <span class="blob blob-peach blob-2"></span>
       <span class="blob blob-yellow blob-3"></span>
+
+      <div class="stamp-badge" aria-hidden="true">15<br>SLOTS<br>OPEN!</div>
 
       <span class="job-badge">WE'RE HIRING</span>
       <h1>Customer Experience <span class="hl">Associate</span></h1>
@@ -55,14 +58,17 @@
 
     <main class="job-body">
 
+      <!-- 1. ABOUT -->
       <section id="about" class="reveal">
         <h2><span class="section-num">1</span>About NovaCore</h2>
         <p>NovaCore Digital Solutions Inc. is a modern IT and business process outsourcing company
         based in Davao City. For over <strong>seven years</strong>, we've partnered with local and
         international clients to deliver customer support, digital marketing, administrative
         assistance, and technology-related services.</p>
+        
         <p>Driven by five core values — <strong>People First, Continuous Growth, Collaboration,
-        Accountability, and Innovation</strong> — we believe that when people grow, great things follow.</p>
+        Accountability, and Innovation</strong> — we believe that when people grow,
+        <strong>great things follow</strong>.</p>
 
         <div class="stat-strip">
           <div class="stat"><span class="num" data-count="7">0</span><span class="lbl">Years in Operation</span></div>
@@ -72,8 +78,60 @@
         </div>
       </section>
 
+      <!-- 2. PHOTO GALLERY (LIFE AT NOVACORE) -->
+      <section id="gallery" class="reveal company-gallery-section">
+        <h2><span class="section-num">2</span>Life at NovaCore</h2>
+        <p class="company-gallery-sub">Discover the culture, people, and environment that make us who we are.</p>
+        
+        <div class="gallery-grid">
+          <!-- Company Building / Modern Office -->
+          <div class="gallery-item item-hero">
+            <img src="https://images.unsplash.com/photo-1497366216548-37526070297c?q=80&w=1200&auto=format&fit=crop" alt="Modern Office">
+            <div class="gallery-overlay">
+              <h4>A Modern & Innovative Workspace</h4>
+              <p>Our tech-driven office in Davao City designed for collaboration and focus.</p>
+            </div>
+          </div>
+
+          <!-- Team Building / Well-being -->
+          <div class="gallery-item item-tall">
+            <img src="https://images.unsplash.com/photo-1522071820081-009f0129c71c?q=80&w=800&auto=format&fit=crop" alt="Team Building">
+            <div class="gallery-overlay">
+              <h4>People Over Productivity</h4>
+              <p>Work-life balance and team building are at our core.</p>
+            </div>
+          </div>
+
+          <!-- Professional Development -->
+          <div class="gallery-item item-wide">
+            <img src="https://images.unsplash.com/photo-1531482615713-2afd69097998?q=80&w=800&auto=format&fit=crop" alt="Training">
+            <div class="gallery-overlay">
+              <h4>Continuous Growth</h4>
+              <p>Upskilling and mentorship for every employee.</p>
+            </div>
+          </div>
+
+          <!-- Fresh Graduates Welcome -->
+          <div class="gallery-item">
+            <img src="https://images.unsplash.com/photo-1515169067868-5387ec356754?q=80&w=600&auto=format&fit=crop" alt="Fresh Grads">
+            <div class="gallery-overlay">
+              <h4>Fresh Grads Welcome</h4>
+            </div>
+          </div>
+
+          <!-- Innovative Tech -->
+          <div class="gallery-item">
+            <img src="https://images.unsplash.com/photo-1552664730-d307ca884978?q=80&w=600&auto=format&fit=crop" alt="Tech">
+            <div class="gallery-overlay">
+              <h4>Innovation First</h4>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 3. JOB OVERVIEW -->
       <section id="role" class="reveal">
-        <h2><span class="section-num">2</span>Job Overview</h2>
+        <h2><span class="section-num">3</span>Job Overview</h2>
         <p>We're looking for <strong>15 Customer Experience Associates</strong> to join our
         <strong>Client Experience Department</strong> in Davao City. You'll be the voice of NovaCore
         to our clients' customers — delivering professional, empathetic, and solution-focused support.</p>
@@ -81,30 +139,38 @@
         this is your chance to grow in a supportive, modern, and people-first workplace.</p>
       </section>
 
-      <section class="reveal">
-        <h2><span class="section-num">3</span>Key Responsibilities</h2>
-        <ul>
-          <li>Deliver excellent customer service through assigned communication channels</li>
-          <li>Respond to inquiries, concerns, and requests professionally and on time</li>
-          <li>Resolve issues with empathy, accuracy, and accountability</li>
-          <li>Document interactions and maintain accurate records</li>
-          <li>Collaborate with team members to meet service quality standards</li>
-          <li>Uphold NovaCore's brand values in every interaction</li>
-          <li>Participate in continuous training and development programs</li>
-        </ul>
-      </section>
-
+      <!-- 4. RESPONSIBILITIES & REQUIREMENTS -->
       <section id="requirements" class="reveal">
-        <h2><span class="section-num">4</span>Qualifications</h2>
-        <ul>
-          <li>At least <span class="placeholder">[INSERT EDUCATIONAL ATTAINMENT]</span></li>
-          <li>Strong communication skills in <span class="placeholder">[INSERT REQUIRED LANGUAGES]</span></li>
-          <li>Excellent interpersonal and problem-solving skills</li>
-          <li>Willingness to work on-site in Davao City</li>
-          <li>Fresh graduates are encouraged to apply</li>
-        </ul>
+        <h2><span class="section-num">4</span>Responsibilities & Requirements</h2>
+        
+        <div style="margin-bottom:24px;">
+          <h3 style="font-size:1.1rem; margin-bottom:12px; color:var(--teal-dark);">Key Responsibilities:</h3>
+          <ul>
+            <li>Deliver excellent customer service through assigned communication channels</li>
+            <li>Respond to inquiries, concerns, and requests professionally and on time</li>
+            <li>Resolve issues with empathy, accuracy, and accountability</li>
+            <li>Document interactions and maintain accurate records</li>
+          </ul>
+        </div>
+
+        <div>
+          <h3 style="font-size:1.1rem; margin-bottom:12px; color:var(--teal-dark);">Educational Attainment:</h3>
+          <ul style="margin-bottom: 24px;">
+            <li>Bachelor's degree or at least 2 years in college (any course).</li>
+            <li>Fresh graduates are welcome to apply (paid training provided).</li>
+          </ul>
+
+          <h3 style="font-size:1.1rem; margin-bottom:12px; color:var(--teal-dark);">Language Qualification:</h3>
+          <ul>
+            <li>Good verbal and written English skills.</li>
+            <li>Fluency in Filipino (Tagalog) or Cebuano/Bisaya is a plus.</li>
+            <li>Excellent interpersonal and problem-solving skills.</li>
+            <li>Willingness to work on-site in Davao City.</li>
+          </ul>
+        </div>
       </section>
 
+      <!-- 5. EMPLOYMENT DETAILS -->
       <section id="details" class="reveal">
         <h2><span class="section-num">5</span>Employment Details</h2>
         <div class="details-grid">
@@ -117,6 +183,7 @@
         </div>
       </section>
 
+      <!-- 6. WHY JOIN US -->
       <section id="culture" class="reveal">
         <h2><span class="section-num">6</span>Why Join NovaCore?</h2>
         <div class="values-grid">
@@ -126,41 +193,42 @@
           <div class="value-card"><div class="icon-wrap">✅</div>Accountability</div>
           <div class="value-card"><div class="icon-wrap">💡</div>Innovation</div>
         </div>
-        <ul style="margin-top:26px;">
-          <li><strong>Modern & Innovative Workplace</strong> — technology-driven ways of working</li>
-          <li><strong>Professional Development</strong> — training, mentorship, advancement</li>
-          <li><strong>Work-Life Balance</strong> — people come before productivity alone</li>
-          <li><strong>Stability</strong> — 7 years serving local and international clients</li>
-        </ul>
       </section>
 
+      <!-- 7. CTA -->
       <section id="apply" class="cta-box reveal">
+        <span class="decoration-star star-1">✦</span>
+        <span class="decoration-star star-2">✧</span>
+        <span class="decoration-star star-3">✦</span>
+
         <h2>Ready to Build Your Future?</h2>
         <p>Be one of the <strong>15 Customer Experience Associates</strong> at NovaCore.
         Fresh graduates and experienced applicants are all welcome.</p>
 
         <div class="contact-list">
           <div class="contact-item">
-            <button class="copy" data-copy="[INSERT APPLICATION EMAIL]">[INSERT APPLICATION EMAIL]</button>
+            <button class="copy" data-copy="careers@novacore.com">careers@novacore.com</button>
             <span class="copy-hint">Email</span>
           </div>
           <div class="contact-item">
-            <button class="copy" data-copy="[INSERT JOB POSTING LINK]">[INSERT JOB POSTING LINK]</button>
+            <button class="copy" data-copy="www.novacore.com/careers">www.novacore.com/careers</button>
             <span class="copy-hint">Link</span>
           </div>
           <div class="contact-item">
-            <button class="copy" data-copy="[INSERT CONTACT NUMBER]">[INSERT CONTACT NUMBER]</button>
+            <button class="copy" data-copy="+63 912 345 6789">+63 912 345 6789</button>
             <span class="copy-hint">Phone</span>
           </div>
         </div>
 
-        <a href="#" class="btn">APPLY NOW →</a>
+        <a href="#" class="btn">APPLY NOW</a>
       </section>
 
     </main>
   </div>
 
   <div class="toast" role="status" aria-live="polite"></div>
+  
+  <!-- FIXED PATH: Single file directory -->
   <script src="main.js"></script>
 </body>
 </html>
