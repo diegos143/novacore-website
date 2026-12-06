@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>NovaCore Social Poster</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <script src="https://cdn.jsdelivr.net/npm/html2canvas@1.4.1/dist/html2canvas.min.js"></script>
+</head>
+<body>
+
+  <div class="poster-stage">
+
+    <div class="poster-header">
+      <div>
+        <h1>Social Media Poster</h1>
+        <p style="font-size:0.85rem; color:#5C6E7F; margin:0;">Final Design with Contact Icons</p>
+      </div>
+      <div class="poster-tools">
+        <button id="export-poster" class="btn">⬇ Download Poster (PNG)</button>
+        <a href="index.html" class="btn btn-outline">← All Ads</a>
+      </div>
+    </div>
+
+    <div class="poster-wrapper">
+      <!-- THE POSTER CANVAS (1080x1080) -->
+      <div class="poster" id="poster">
+
+        <div class="poster-bg-shape shape-1"></div>
+        <div class="poster-bg-shape shape-2"></div>
+
+        <!-- TOP HALF: Visual Area -->
+        <div class="poster-top-half">
+          <div class="poster-header-text">
+            <span class="poster-top-label">NovaCore Digital Solutions</span>
+            <h1 class="poster-main-title">
+              We Are<br>
+              <span>Hiring!</span>
+            </h1>
+            <p class="poster-subtitle">
+              Grow your skills. Build your future. 
+              Join our modern, people-first team.
+            </p>
+          </div>
+
+          <!-- MAIN IMAGE (Your LinkedIn photo) -->
+          <div class="poster-image-slot-main">
+            <img src="https://media.licdn.com/dms/image/v2/D5612AQG7hlMeb8MTQg/article-cover_image-shrink_720_1280/article-cover_image-shrink_720_1280/0/1711077092004?e=2147483647&v=beta&t=zoY42FUOPLt3-_AiPRm4ANhNqLCOEKJwPIT_nE-nRfQ" alt="NovaCore Team">
+          </div>
+        </div>
+
+        <!-- BOTTOM HALF: Clean Details Area -->
+        <div class="poster-bottom-half">
+
+          <div class="poster-dual-layout">
+            
+            <!-- Left Column: Role & Career -->
+            <div>
+              <h3 class="poster-section-title">The Role</h3>
+              <ul class="poster-list">
+                <li>Customer Experience Associate</li>
+                <li>15 Open Positions</li>
+                <li>Full-Time / On-Site</li>
+                <li>Fresh Graduates Welcome</li>
+                <li>Continuous Career Growth</li>
+              </ul>
+            </div>
+
+            <!-- Right Column: Culture & Perks -->
+            <div>
+              <h3 class="poster-section-title">Why Join Us?</h3>
+              <ul class="poster-list">
+                <li>People-First Culture</li>
+                <li>Work-Life Balance</li>
+                <li>Collaboration & Teamwork</li>
+                <li>Accountability & Innovation</li>
+                <li>Job Stability (7 Years)</li>
+              </ul>
+            </div>
+
+          </div>
+
+          <!-- Footer: Socials & Contacts -->
+          <div class="poster-footer-new">
+            
+            <!-- Facebook Icon (Left) -->
+            <div class="poster-socials">
+              <a href="#" class="social-icon" title="Facebook">
+                <svg viewBox="0 0 24 24"><path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.469h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.469h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/></svg>
+              </a>
+              <a href="mailto:careers@novacore.com" class="social-icon" title="Email">
+                <svg viewBox="0 0 24 24"><path d="M20 4H4c-1.1 0-1.99.9-1.99 2L2 18c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 4l-8 5-8-5V6l8 5 8-5v2z"/></svg>
+              </a>
+            </div>
+
+            <!-- Contact Info (Right) -->
+            <div class="poster-contact-block">
+              <div class="poster-contact-item">
+                <svg viewBox="0 0 24 24"><path d="M20 4H4c-1.1 0-1.99.9-1.99 2L2 18c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 4l-8 5-8-5V6l8 5 8-5v2z"/></svg>
+                <span contenteditable="true" data-placeholder="[EMAIL ADDRESS]">careers@novacore.com</span>
+              </div>
+              <div class="poster-contact-item">
+                <svg viewBox="0 0 24 24"><path d="M6.62 10.79c1.44 2.83 3.76 5.14 6.59 6.59l2.2-2.2c.27-.27.67-.36 1.02-.24 1.12.37 2.33.57 3.57.57.55 0 1 .45 1 1V20c0 .55-.45 1-1 1-9.39 0-17-7.61-17-17 0-.55.45-1 1-1h3.5c.55 0 1 .45 1 1 0 1.25.2 2.45.57 3.57.11.35.03.74-.25 1.02l-2.2 2.2z"/></svg>
+                <span contenteditable="true" data-placeholder="[PHONE NUMBER]">+63 912 345 6789</span>
+              </div>
+              <div class="poster-contact-item" style="font-size: 15px; color: #5C6E7F; margin-top: 4px;">
+                📍 Davao City, Philippines
+              </div>
+            </div>
+
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Toast Notification -->
+  <div class="toast" id="toast" style="position:fixed; bottom:24px; left:50%; transform:translate(-50%, 120%); background:#0A2540; color:white; padding:14px 26px; border-radius:99px; font-weight:600; transition:transform 0.3s ease; z-index:999;"></div>
+
+  <!-- Poster Interaction & Export Script -->
+  <script>
+    const exportBtn = document.getElementById("export-poster");
+    const poster = document.getElementById("poster");
+    const toast = document.getElementById("toast");
+
+    function showToast(msg) {
+      if(!toast) return;
+      toast.textContent = msg;
+      toast.style.transform = "translate(-50%, 0)";
+      setTimeout(() => { toast.style.transform = "translate(-50%, 120%)"; }, 2500);
+    }
+
+    // Handle Editable Text
+    document.querySelectorAll('[contenteditable="true"]').forEach(el => {
+      el.addEventListener('blur', () => {
+        if (!el.textContent.trim()) el.textContent = el.dataset.placeholder || "……";
+      });
+      el.addEventListener('keydown', (e) => {
+        if (e.key === 'Escape') el.blur();
+      });
+    });
+
+    // Download logic
+    if (exportBtn) {
+      exportBtn.addEventListener("click", async () => {
+        if (typeof html2canvas === "undefined") {
+          showToast("Error: html2canvas not loaded."); return;
+        }
+        showToast("Generating high-res PNG...");
+        
+        const prevTransform = poster.style.transform;
+        poster.style.transform = "none"; // Remove scaling for export
+
+        try {
+          const canvas = await html2canvas(poster, {
+            scale: 2, 
+            backgroundColor: "#F8FAFC", 
+            useCORS: true, 
+            logging: false
+          });
+          const link = document.createElement("a");
+          link.download = "NovaCore-Customer-Experience-Associate.png";
+          link.href = canvas.toDataURL("image/png");
+          link.click();
+          showToast("✓ Poster downloaded successfully!");
+        } catch (err) {
+          showToast("Export failed. Check console for CORS errors.");
+          console.error(err);
+        } finally {
+          poster.style.transform = prevTransform;
+        }
+      });
+    }
+  </script>
+</body>
+</html>
