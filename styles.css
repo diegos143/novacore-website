@@ -1196,7 +1196,7 @@ ul{list-style:none;padding:0}
   border-radius: 24px; 
 }
 
-/* TOP HALF - Reduced Height */
+/* TOP HALF */
 .poster-top-half {
   position: relative; height: 42%; 
   background: #0A2540; z-index: 1;
@@ -1220,7 +1220,7 @@ ul{list-style:none;padding:0}
 /* Text Container */
 .poster-header-text { 
   position: absolute; 
-  top: 30px; left: 70px; /* Moved up slightly */
+  top: 30px; left: 70px; 
   width: 55%;
   z-index: 2; 
   color: #fff; 
@@ -1268,7 +1268,7 @@ ul{list-style:none;padding:0}
   color: #FFD166; margin: 0; letter-spacing: 0.02em;
 }
 
-/* Image Slot */
+/* Image Slot - Balanced Center */
 .poster-image-slot-main {
   position: absolute; 
   top: 0; 
@@ -1283,7 +1283,9 @@ ul{list-style:none;padding:0}
   
   background-image: url('https://media.licdn.com/dms/image/v2/D5612AQG7hlMeb8MTQg/article-cover_image-shrink_720_1280/article-cover_image-shrink_720_1280/0/1711077092004?e=2147483647&v=beta&t=zoY42FUOPLt3-_AiPRm4ANhNqLCOEKJwPIT_nE-nRfQ');
   background-size: cover;
-  background-position: 20% center; 
+  
+  /* Centered perfectly to balance both girls */
+  background-position: 40% center; 
 }
 
 /* Hide img tag */
