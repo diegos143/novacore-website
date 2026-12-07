@@ -44,7 +44,7 @@
       <div class="stamp-badge" aria-hidden="true">15<br>SLOTS<br>OPEN!</div>
 
       <span class="job-badge">WE'RE HIRING</span>
-      <h1>Customer Experience <span class="hl">Associate</span></h1>
+      <h1>Customer Experience <span style="color: var(--yellow);">Associate</span></h1>
       <p class="tagline">"Grow Your Skills. Build Your Future."</p>
       <div class="hero-facts">
         <span class="pill pill-teal">📍 Davao City</span>
@@ -56,7 +56,6 @@
 
     <main class="job-body">
 
-      <!-- 1. ABOUT -->
       <section id="about" class="reveal">
         <h2><span class="section-num">1</span>About NovaCore</h2>
         <p>NovaCore Digital Solutions Inc. is a modern IT and business process outsourcing company
@@ -76,7 +75,6 @@
         </div>
       </section>
 
-      <!-- 2. PHOTO GALLERY (LIFE AT NOVACORE) -->
       <section id="gallery" class="reveal company-gallery-section">
         <h2><span class="section-num">2</span>Life at NovaCore</h2>
         <p class="company-gallery-sub">Discover the culture, people, and environment that make us who we are.</p>
@@ -122,7 +120,6 @@
         </div>
       </section>
 
-      <!-- 3. JOB OVERVIEW -->
       <section id="role" class="reveal">
         <h2><span class="section-num">3</span>Job Overview</h2>
         <p>We're looking for <strong>15 Customer Experience Associates</strong> to join our
@@ -132,7 +129,6 @@
         this is your chance to grow in a supportive, modern, and people-first workplace.</p>
       </section>
 
-      <!-- 4. RESPONSIBILITIES & REQUIREMENTS (UPDATED TO MATCH POSTER) -->
       <section id="requirements" class="reveal">
         <h2><span class="section-num">4</span>Responsibilities & Requirements</h2>
         
@@ -159,7 +155,6 @@
         </div>
       </section>
 
-      <!-- 5. EMPLOYMENT DETAILS -->
       <section id="details" class="reveal">
         <h2><span class="section-num">5</span>Employment Details</h2>
         <div class="details-grid">
@@ -172,19 +167,28 @@
         </div>
       </section>
 
-      <!-- 6. WHY JOIN US -->
       <section id="culture" class="reveal">
         <h2><span class="section-num">6</span>Why Join NovaCore?</h2>
-        <div class="values-grid">
-          <div class="value-card"><div class="icon-wrap">🤝</div>People First</div>
-          <div class="value-card"><div class="icon-wrap">📈</div>Continuous Growth</div>
-          <div class="value-card"><div class="icon-wrap">👥</div>Collaboration</div>
-          <div class="value-card"><div class="icon-wrap">✅</div>Accountability</div>
-          <div class="value-card"><div class="icon-wrap">💡</div>Innovation</div>
+        
+        <div class="poster-value-list" style="display: grid; grid-template-columns: 1fr 1fr; gap: 16px;">
+          <div class="poster-value-item">
+            <strong>People First:</strong> HMO, Wellness & Work-Life Balance
+          </div>
+          <div class="poster-value-item">
+            <strong>Continuous Growth:</strong> Paid Training & Career Mentorship
+          </div>
+          <div class="poster-value-item">
+            <strong>Collaboration:</strong> Modern, Team-Focused Davao Office
+          </div>
+          <div class="poster-value-item">
+            <strong>Accountability:</strong> Competitive Pay + Incentives
+          </div>
+          <div class="poster-value-item">
+            <strong>Innovation:</strong> Up-to-Date Tech & Smart Workflows
+          </div>
         </div>
       </section>
 
-      <!-- 7. CTA -->
       <section id="apply" class="cta-box reveal">
         <span class="decoration-star star-1">✦</span>
         <span class="decoration-star star-2">✧</span>
@@ -208,14 +212,51 @@
             <span class="copy-hint">Phone</span>
           </div>
         </div>
-
-        <a href="#" class="btn">APPLY NOW</a>
+        
+        <!-- The invisible marker where the button should dock -->
+        <div id="dock-marker" style="height: 80px; width: 100%;"></div>
       </section>
 
     </main>
   </div>
 
+  <!-- The Floating Button -->
+  <a href="#" class="btn sticky-apply-btn" id="floating-btn">APPLY NOW</a>
+
   <div class="toast" role="status" aria-live="polite"></div>
   <script src="main.js"></script>
+  
+  <script>
+    document.addEventListener("DOMContentLoaded", function() {
+      const btn = document.getElementById('floating-btn');
+      const marker = document.getElementById('dock-marker');
+      
+      function updateButtonPosition() {
+        const markerRect = marker.getBoundingClientRect();
+        const windowHeight = window.innerHeight;
+
+        // Check if the marker (docking spot) is visible on screen
+        if (markerRect.top < windowHeight - 30) {
+          // DOCK IT: Place it exactly at the marker's top position
+          const absoluteTop = markerRect.top + window.scrollY + 10; // +10 for spacing
+          btn.style.position = 'absolute';
+          btn.style.top = absoluteTop + 'px';
+          btn.style.bottom = 'auto';
+        } else {
+          // FLOAT IT: Keep it at the bottom of the screen
+          btn.style.position = 'fixed';
+          btn.style.top = 'auto';
+          btn.style.bottom = '30px';
+        }
+      }
+
+      // Update on scroll and resize
+      window.addEventListener('scroll', updateButtonPosition);
+      window.addEventListener('resize', updateButtonPosition);
+      
+      // Initial run
+      setTimeout(updateButtonPosition, 100); 
+    });
+  </script>
 </body>
 </html>
