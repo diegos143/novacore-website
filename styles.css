@@ -1365,3 +1365,122 @@ ul{list-style:none;padding:0}
 @media (max-width: 700px) { .poster { transform: scale(0.5); margin-bottom: -540px; } }
 @media (max-width: 550px) { .poster { transform: scale(0.38); margin-bottom: -670px; } }
 @media (max-width: 420px) { .poster { transform: scale(0.32); margin-bottom: -734px; } }
+/* ============================================================
+   JOB PAGE - WHY JOIN US (MATCHING POSTER STYLE)
+   ============================================================ */
+.poster-value-list {
+  list-style: none; padding: 0; margin: 0; display: flex; flex-direction: column; gap: 12px;
+}
+.poster-value-item {
+  background: #FFFFFF;
+  border: 1px solid rgba(0, 180, 216, 0.3);
+  border-radius: 8px; padding: 16px 20px;
+  font-size: 16px; color: #1A2A3A; line-height: 1.4;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.03);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+.poster-value-item:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 20px rgba(0,0,0,0.06);
+  border-color: #00B4D8;
+}
+.poster-value-item strong { 
+  color: #0A2540; font-family: var(--font-head); font-weight: 800; 
+  display: block; font-size: 1.1rem; margin-bottom: 4px;
+}
+
+
+/* ============================================================
+   FIX: STICKY APPLY BUTTON & REMOVE NAV DOT
+   ============================================================ */
+.topbar nav a::after {
+  display: none !important; /* Kills the floating nav dot */
+}
+
+.sticky-wrapper {
+  position: sticky;
+  bottom: 30px; /* Floats 30px from bottom of screen */
+  z-index: 999;
+  display: flex;
+  justify-content: center;
+  width: 100%;
+  margin-top: 30px; 
+  pointer-events: none; 
+}
+
+.sticky-apply-btn {
+  pointer-events: auto; 
+  box-shadow: 0 10px 30px rgba(0, 180, 216, 0.4);
+  padding: 16px 40px;
+  font-size: 1.1rem;
+  border-radius: 99px;
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  transition: transform 0.2s ease;
+}
+
+.sticky-apply-btn:hover {
+  transform: translateY(-4px);
+}
+
+/* ============================================================
+   FIX FOR SOCIAL MEDIA POSTER: SHRINK "WHY JOIN US"
+   ============================================================ */
+.poster-value-list {
+  gap: 6px !important; /* Tighter spacing between cards */
+}
+
+.poster-value-item {
+  padding: 8px 12px !important; /* Smaller padding */
+  font-size: 13px !important; /* Smaller text */
+  line-height: 1.3 !important;
+}
+
+.poster-value-item strong {
+  font-size: 0.95rem !important; /* Smaller bold title */
+  margin-bottom: 2px !important;
+}
+
+
+/* ============================================================
+   FINAL FIX: FLOATING AND DOCKING BUTTON
+   ============================================================ */
+
+/* Hide the dark circle */
+.toast {
+  display: none !important;
+}
+
+/* Hide the nav dot */
+.topbar nav a::after {
+  display: none !important;
+}
+
+/* The Button Style */
+.sticky-apply-btn {
+  position: fixed;
+  bottom: 30px;
+  left: 50%;
+  transform: translateX(-50%);
+  z-index: 999;
+  box-shadow: 0 10px 30px rgba(0, 180, 216, 0.4);
+  padding: 16px 40px;
+  font-size: 1.1rem;
+  border-radius: 99px;
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  transition: transform 0.2s ease, top 0.1s ease-out;
+  
+  background: linear-gradient(135deg, var(--teal), var(--teal-dark));
+  color: #fff;
+  font-family: var(--font-head);
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.sticky-apply-btn:hover {
+  transform: translateX(-50%) translateY(-4px);
+  color: #fff;
+}
