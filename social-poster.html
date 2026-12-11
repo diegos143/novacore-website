@@ -7,6 +7,16 @@
   <link href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,400;0,500;0,600;0,700;0,800;1,500&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="styles.css">
   <script src="https://cdn.jsdelivr.net/npm/html2canvas@1.4.1/dist/html2canvas.min.js"></script>
+  <style>
+    /* PNG export: fixes text and underline alignment */
+    body > div:last-child img { display: inline-block !important; }
+
+    /* PNG export: bakes the blur into the bottom photo */
+    .poster-bottom-half {
+      background-image: url('https://images.unsplash.com/photo-1522071820081-009f0129c71c?q=80&w=1200&auto=format&fit=crop&blur=40');
+    }
+    .poster-bottom-half::before { backdrop-filter: none; }
+  </style>
 </head>
 <body>
 
@@ -44,6 +54,10 @@
           <!-- Image Slot -->
           <div class="poster-image-slot-main">
             <!-- Image is handled by CSS background -->
+            <!-- Navy curve so the curved edge also shows in the PNG -->
+            <svg width="540" height="453.6" viewBox="0 0 540 453.6" style="position:absolute; top:0; left:0;">
+              <path d="M0 0 H74 A513 544 0 0 0 74 453.6 H0 Z" fill="#0A2540"/>
+            </svg>
           </div>
         </div>
 
@@ -178,6 +192,7 @@
         poster.style.marginBottom = "0px";
         
         try {
+          await document.fonts.ready;
           const canvas = await html2canvas(poster, {
             scale: 2, 
             backgroundColor: "#0A2540", 
